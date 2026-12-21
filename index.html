@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#101028">
+  <meta name="description" content="El lugar donde se reúnen los videojuegos de Interventhor.">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <title>Interventhor Games</title>
+  <link rel="icon" href="icon-192.png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="games.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <div id="home">
+    <header class="topbar">
+      <div class="topbar-inner">
+        <a class="brand" href="./" aria-label="Interventhor Games, inicio">
+          <img src="icon-192.png" width="46" height="46" alt="">
+          <span>INTERVENTHOR <strong>GAMES</strong></span>
+        </a>
+        <button id="install" class="install" type="button">Instalar app <span aria-hidden="true">↓</span></button>
+      </div>
+    </header>
+    <main class="shell">
+      <section class="intro">
+        <div>
+          <p class="eyebrow"><span class="online-dot"></span> TU COLECCIÓN</p>
+          <h1>Selecciona<br><em>tu juego.</em></h1>
+          <p class="lead">Todos tus juegos en un solo lugar.</p>
+        </div>
+        <img class="hero-icon" src="icon-512.png" alt="">
+      </section>
+      <section aria-labelledby="library-title">
+        <div class="section-heading">
+          <h2 id="library-title">Biblioteca</h2>
+          <label class="picker">
+            <span class="sr-only">Seleccionar juego</span>
+            <select id="jump" aria-label="Seleccionar juego">
+              <option value="">Elegir juego…</option>
+            </select>
+          </label>
+        </div>
+        <div id="games" class="game-grid"></div>
+        <noscript>Activa JavaScript para utilizar la biblioteca de juegos.</noscript>
+      </section>
+    </main>
+    <footer><span>INTERVENTHOR GAMES</span><span id="connection" role="status"></span></footer>
+  </div>
+  <section id="player" hidden aria-label="Juego abierto">
+    <div class="player-bar">
+      <button id="back" class="back" type="button">‹ <span>Biblioteca</span></button>
+      <strong id="player-title"></strong>
+      <a id="open-direct" target="_blank" rel="noopener" aria-label="Abrir juego en el navegador">↗</a>
+    </div>
+    <iframe id="game-frame" title="Videojuego" allow="autoplay; fullscreen; gamepad" allowfullscreen></iframe>
+  </section>
+  <dialog id="install-help">
+    <form method="dialog">
+      <button class="close" aria-label="Cerrar" value="close">×</button>
+    </form>
+    <img src="icon-192.png" alt="" width="62" height="62">
+    <h2>Instalar Interventhor Games</h2>
+    <p>En Android, abre el menú de Chrome (⋮) y pulsa «Instalar aplicación» o «Añadir a pantalla de inicio».</p>
+    <p>En iPhone, abre Safari, pulsa Compartir y elige «Añadir a pantalla de inicio».</p>
+    <p>En ordenador, utiliza el icono de instalación de la barra de direcciones si está disponible.</p>
+    <form method="dialog"><button class="button primary wide">Entendido</button></form>
+  </dialog>
+</body>
+</html>
