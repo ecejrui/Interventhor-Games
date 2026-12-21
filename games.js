@@ -15,6 +15,6 @@ window.GAMES = [
     genre: "Acción · Supervivencia",
     description: "Defiende la posición, recluta especialistas y mejora tu escuadra frente a oleadas enemigas.",
     cover: "ultima-resistencia-cover.webp",
-    url: null
+    url: "https://ecejrui.github.io/Interventhor-Games/ultima-resistencia.html"
   }
 ];
