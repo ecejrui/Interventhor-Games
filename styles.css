@@ -36,10 +36,9 @@ h2 { font-size:23px; margin:0; letter-spacing:-.035em; }
 .picker select { max-width:205px; border:1px solid #40446a; background:#171a32; color:var(--ink); padding:10px 12px; border-radius:8px; font-weight:600; font-size:14px; }
 .game-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:20px; }
 .game-card { position:relative; border:1px solid var(--line); background:var(--panel); border-radius:15px; overflow:hidden; display:flex; flex-direction:column; min-width:0; box-shadow:0 8px 26px #05061133; }
-.cover { position:relative; aspect-ratio: 2.14; background:#221f3e; overflow:hidden; }
+.cover { position:relative; aspect-ratio: 1842 / 854; background:#221f3e; overflow:hidden; }
 .cover::after { content:""; position:absolute; inset:0; background:linear-gradient(0deg,#15182ea6,transparent 55%); pointer-events:none; }
-.cover img { display:block; width:100%; height:100%; object-fit:cover; object-position: center 38%; }
-.game-card[data-game="ultima-resistencia"] .cover img { object-position:center 25%; }
+.cover img { display:block; width:100%; height:auto; object-fit:contain; }
 .game-details { padding:18px; display:flex; flex:1; flex-direction:column; }
 .genre { color:var(--cyan); font-size:11px; letter-spacing:.11em; font-weight:700; margin:0 0 9px; text-transform:uppercase; }
 .game-card h3 { font-size:25px; letter-spacing:-.04em; line-height:1.15; margin:0; }
